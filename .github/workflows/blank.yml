@@ -33,6 +33,7 @@ jobs:
       - name: Run a multi-line script
         run: |
           touch abc.txt 
+          touch xyz.txt
           ls -l 
 
   test:
@@ -41,4 +42,4 @@ jobs:
     steps:
       - name: Run a multi-line script
         run: |
-          ls -l 
+          ls -l
